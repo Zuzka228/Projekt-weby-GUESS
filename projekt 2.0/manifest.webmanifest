@@ -1,0 +1,17 @@
+{
+  "name": "Guess",
+  "short_name": "Guess",
+  "description": "Slovni logicka hra pro trenink anglickych ctyrpismennych slov.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#eef2ee",
+  "theme_color": "#2f6f73",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

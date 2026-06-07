@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="theme-color" content="#cfcfcf">
+  <meta name="description" content="Guess is a four-letter word guessing game.">
+  <title>Guess</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<div class="app">
+  <h1>Guess</h1>
+
+  <div class="stats">
+    <div>Score: <span id="score">0</span></div>
+    <div>Combo: <span id="combo">0</span></div>
+    <div>Lives: <span id="tries">7</span></div>
+  </div>
+
+  <div id="board"></div>
+
+  <form id="guessForm">
+    <input id="input" maxlength="4" placeholder="type..." autocomplete="off" />
+    <button id="submit" type="submit">Guess</button>
+    <button id="restart" type="button">Restart</button>
+  </form>
+
+  <p id="message"></p>
+  <p id="bestInfo">Best score: <span id="bestScore">0</span></p>
+
+</div>
+  <script src="script.js?v=3"></script>
+</body>
+</html>
